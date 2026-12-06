@@ -1,0 +1,53 @@
+/* reponsive header */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    margin-left: auto;
+  }
+  .navbar > ul {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 150px;
+   background-color: var(--primary-color);
+   
+    padding: 20px;
+  }
+  .navbar> ul > a {
+    color: white ;
+  } 
+  .navbar > ul > a:hover {
+color: black;
+  }
+  #menu-toggle:checked ~ .navbar > ul {
+    display: flex;
+  }
+  .btn {
+    display: none;
+
+  }
+  .header > h2 {
+    margin-left: 3rem;
+  }
+}
+/* responsive service page */
+@media (max-width: 1029px) {
+  .category-grid {
+  display: flex;
+   
+   flex-wrap: wrap;
+   justify-content: center;
+  }
+  
+}
+/* responsive provider page */
+@media (max-width: 1029px) {
+    .provider-grid {
+   display: grid;
+   grid-template-columns: 1fr;
+
+    }
+}

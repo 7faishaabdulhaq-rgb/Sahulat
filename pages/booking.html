@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <!-- link css file -->
+     <link rel="stylesheet" href="../css/style.css">
+     <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <header class="header">
+    
+       <img src="../images/sahulat-pakistan.webp" class="logo">
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">☰</label>
+      <nav class="navbar">
+        <ul>
+          <a href="../index.html"><li>Home</li></a>
+          <a href="provider.html">Providers</a>
+          <a href="booking.html"><li>My Bookings</li></a>
+        </ul>
+      </nav>
+    </header>
+      
+
+<!-- 4. BOOKING FORM -->
+<section class="section booking-section" id="booking-form">
+
+    <div class="section-heading">
+        <h2>Book a Service</h2>
+        <p>Fill in your details to request a booking.</p>
+    </div>
+
+    <form class="booking-form">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="03XXXXXXXXX" required>
+
+        <label for="area">Area</label>
+        <select id="area" required>
+            <option value="">Select your area</option>
+            <option>Gulshan-e-Iqbal</option>
+            <option>Johar</option>
+            <option>Clifton</option>
+            <option>North Nazimabad</option>
+        </select>
+
+        <label for="date">Booking Date</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Time Slot</label>
+        <select id="time" required>
+            <option value="">Select time</option>
+            <option>09:00 AM - 12:00 PM</option>
+            <option>12:00 PM - 03:00 PM</option>
+            <option>03:00 PM - 06:00 PM</option>
+        </select>
+
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" rows="4"
+                  placeholder="Write your requirements"></textarea>
+
+        <a href="#book"> <button type="submit" class="primary-btn">Submit Booking</button> </a>
+
+    </form>
+</section>
+ <div class="section-heading" id="book">
+        <h2>My Bookings</h2>
+        <p>Check your service booking details.</p>
+    </div>
+
+    <div class="booking-list">
+
+        <article class="booking-card">
+            <div>
+                <h3>Electrician</h3>
+                <p>Provider: Ali Ahmed</p>
+                <p>Area: Gulshan-e-Iqbal</p>
+                <p>Date: 10 December 2026</p>
+            </div>
+            <span class="status pending">Pending</span>
+        </article>
+
+        <article class="booking-card">
+            <div>
+                <h3>Plumber</h3>
+                <p>Provider: Usman Khan</p>
+                <p>Area: Johar</p>
+                <p>Date: 11 December 2026</p>
+            </div>
+            <span class="status confirmed">Confirmed</span>
+        </article>
+</body>
+</html>
